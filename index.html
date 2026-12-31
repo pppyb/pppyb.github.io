@@ -66,25 +66,27 @@
         }
         .profile-grid {
             display: grid;
-            grid-template-columns: 1fr 260px;
+            grid-template-columns: 1fr 240px;
             gap: 30px;
             align-items: start;
         }
         .profile-image-col {
-            width: 260px;
+            width: 240px;
         }
         .profile-img { 
-            width: 260px; 
-            height: 260px; 
+            display: block;
+            width: 240px;
+            height: 240px;
             object-fit: cover; 
-            border-radius: 4px;
             border: 1px solid #ddd;
         }
         .photo-credit {
-            margin-top: 4px;
+            max-width: 240px;
+            margin-top: 10px;
             color: #777;
             font-size: 0.75em;
             text-align: center;
+            text-wrap: balance;
         }
         .photo-credit a { color: inherit; }
         .profile-info {
@@ -437,8 +439,8 @@
                     </div>
                 </div>
                 <div class="profile-image-col">
-                    <img src="images/IMG_9461.JPG" alt="Yibo Peng" class="profile-img">
-                    <div class="photo-credit">(Photo by <a href="https://m1-llie.github.io/">Yiwei</a>, <a href="https://scholar.google.com/citations?user=goMxweoAAAAJ&amp;hl=en">Xi</a> &amp; <a href="https://scholar.google.com/citations?user=S7SV08AAAAAJ&amp;hl=zh-CN">Wanyue</a>, September 2026)</div>
+                    <img src="images/IMG_2775.JPG" alt="Yibo Peng" class="profile-img">
+                    <div class="photo-credit">(Special thanks to <a href="https://yifanqiao.com/">Yifan</a> for taking my profile picture.)</div>
                 </div>
             </div>
         </section>
