@@ -66,22 +66,19 @@
         }
         .profile-grid {
             display: grid;
-            grid-template-columns: 1fr 240px;
+            grid-template-columns: minmax(0, 1fr) auto;
             gap: 30px;
             align-items: start;
         }
-        .profile-image-col {
-            width: 240px;
-        }
         .profile-img { 
             display: block;
+            margin-inline: auto;
             width: 240px;
             height: 240px;
             object-fit: cover; 
             border: 1px solid #ddd;
         }
         .photo-credit {
-            max-width: 240px;
             margin-top: 10px;
             color: #777;
             font-size: 0.75em;
